@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clownfish</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(to bottom, #ccefff, #ffffff);
+      color: #333;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .image-frame {
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      margin-bottom: 25px;
+    }
+
+    .image-frame img {
+      width: 100%;
+      transition: transform 0.5s ease;
+    }
+
+    .image-frame:hover img {
+      transform: scale(1.05);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #0077b6;
+    }
+
+    .description {
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .highlight {
+      color: #f97300;
+      font-weight: bold;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      background: #0077b6;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .back-link:hover {
+      background: #005f8f;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="image-frame">
+      <img src="https://i.pinimg.com/736x/bc/91/c1/bc91c17c471c8eda3798d070510e1d42.jpg" alt="Clownfish">
+    </div>
+
+    <h1>sea-turtle</h1>
+
+
+
+<div class="description">
+  <p>
+    <span class="highlight">Sea turtles</span> are large, graceful marine reptiles found in oceans around the world. They belong to the order *Testudines* and have existed for over 100 million years.
+    These creatures are known for their streamlined shells, strong flippers, and long migratory behavior.
+  </p>
+  <p>
+    Sea turtles spend most of their lives in the water, only coming ashore to lay eggs. They play important ecological roles, such as maintaining healthy seagrass beds and coral reefs.
+  </p>
+  <p>
+    Unfortunately, many sea turtle species are now endangered due to habitat destruction, plastic pollution, climate change, and accidental fishing bycatch.
+  </p>
+</div>
+<h2>เต่าทะเล</h2>
+
+<div class="description">
+  <p>
+    <span class="highlight">เต่าทะเล</span> เป็นสัตว์เลื้อยคลานที่อาศัยอยู่ในทะเล มีรูปร่างโดดเด่นด้วยกระดองที่แบนเรียบและขาหน้าคล้ายพาย ทำให้สามารถว่ายน้ำได้อย่างคล่องแคล่ว
+    พวกมันมีอายุยืนยาวและมักเดินทางข้ามมหาสมุทรในการอพยพหรือวางไข่
+  </p>
+  <p>
+    เต่าทะเลมีบทบาทสำคัญในระบบนิเวศ เช่น การควบคุมประชากรแมงกะพรุนและช่วยรักษาสุขภาพของหญ้าทะเล
+    อย่างไรก็ตาม ปัจจุบันเต่าทะเลหลายชนิดกำลังเผชิญกับภาวะใกล้สูญพันธุ์จากการล่า การทำลายแหล่งที่อยู่อาศัย ขยะพลาสติก และการติดเครื่องมือประมง
+  </p>
+</div>
+
+
+    <a href="shallow-water.html" class="back-link">← Back to Shallow Water Animals</a>
+  </div>
+
+</body>
+</html>

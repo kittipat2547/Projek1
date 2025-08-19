@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Clownfish</title>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Quicksand', sans-serif;
+      background: linear-gradient(to bottom, #ccefff, #ffffff);
+      color: #333;
+      padding: 30px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      background-color: rgba(255, 255, 255, 0.9);
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+      animation: fadeIn 1s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .image-frame {
+      overflow: hidden;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+      margin-bottom: 25px;
+    }
+
+    .image-frame img {
+      width: 100%;
+      transition: transform 0.5s ease;
+    }
+
+    .image-frame:hover img {
+      transform: scale(1.05);
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+      color: #0077b6;
+    }
+
+    .description {
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    .highlight {
+      color: #f97300;
+      font-weight: bold;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-top: 30px;
+      background: #0077b6;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .back-link:hover {
+      background: #005f8f;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        padding: 20px;
+      }
+
+      h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <div class="image-frame">
+      <img src="https://i.pinimg.com/1200x/12/ab/7f/12ab7fd2550a84c414a59ee0629787b1.jpg" alt="Clownfish">
+    </div>
+
+    <h1>Clownfish</h1>
+
+    <div class="description">
+      <p>
+        The <span class="highlight">Clownfish</span> is a small, brightly colored fish found in warm shallow waters.
+        Famous for its orange color and white stripes, it often lives among <span class="highlight">sea anemones</span>,
+        gaining protection from predators while providing food for its host.
+      </p>
+      <p>
+        Found in the Indian and Pacific Oceans, clownfish are also known for their role in pop culture, notably in movies.
+        What makes them even more fascinating is their ability to <span class="highlight">change gender</span> — born male,
+        the dominant one can become female when necessary.
+      </p>
+      <h2>ปลาการ์ตูน</h2>
+
+<div class="description">
+  <p>
+    <span class="highlight">ปลาการ์ตูน</span> เป็นปลาขนาดเล็กที่มีสีสันสดใส พบได้ในน้ำตื้นที่มีอุณหภูมิอบอุ่น โดยเฉพาะในบริเวณมหาสมุทรอินเดียและแปซิฟิก
+    ลักษณะเด่นของปลาชนิดนี้คือ ลำตัวสีส้มสดใส มีแถบสีขาวสลับ และมักอาศัยอยู่ร่วมกับดอกไม้ทะเล (sea anemones) เพื่อป้องกันตัวจากศัตรูตามธรรมชาติ
+  </p>
+  <p>
+    ปลาการ์ตูนยังเป็นที่รู้จักอย่างแพร่หลายในวัฒนธรรมสมัยนิยม เช่น ภาพยนตร์แอนิเมชันชื่อดัง
+    สิ่งที่น่าสนใจอีกอย่างคือ พวกมันสามารถ <span class="highlight">เปลี่ยนเพศ</span> ได้ โดยปลาทุกตัวจะเกิดมาเป็นเพศผู้
+    และตัวที่มีอำนาจสูงสุดในกลุ่มสามารถเปลี่ยนเป็นเพศเมียได้เมื่อจำเป็น
+  </p>
+</div>
+
+    </div>
+
+    <a href="shallow-water.html" class="back-link">← Back to Shallow Water Animals</a>
+  </div>
+
+</body>
+</html>

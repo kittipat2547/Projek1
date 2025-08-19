@@ -1,0 +1,191 @@
+/* รีเซ็ต */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: Arial, sans-serif;
+}
+
+/* HERO SECTION */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* วิดีโอพื้นหลัง */
+.background-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  min-width: 100%;
+  min-height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+/* ชั้นมืด overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  z-index: -1;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.logo {
+  color: white;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+nav ul li a:hover {
+  border-bottom: 2px solid white;
+}
+
+/* Content ตรง hero */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  text-align: center;
+  z-index: 1;
+}
+
+/* ปรับเฉพาะ shallow-hero */
+.shallow-hero {
+  background: url('https://i.pinimg.com/1200x/3c/d8/2b/3cd82b69713ab6757410f187cf66d4d1.jpg') center center/cover no-repeat;
+  height: 60vh; /* 🔻 ลดความสูงจาก 90vh → 60vh */
+}
+
+/* ปรับตำแหน่งข้อความใน shallow-hero */
+.shallow-hero .content {
+  top: 100px;        /* ห่างจากขอบบน */
+  left: 60px;        /* ชิดซ้าย */
+  transform: none;   /* ไม่ต้องย้ายจุดกึ่งกลางแล้ว */
+  text-align: left;
+  max-width: 600px;
+}
+
+.content h1 {
+  font-size: 3.5rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.5);
+  margin-bottom: 10px;
+}
+
+.content h2 {
+  font-size: 1.2rem;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+  margin-bottom: 30px;
+}
+
+.btn {
+  background-color: #ffd580;
+  color: #333;
+  padding: 14px 30px;
+  border-radius: 50px;
+  text-decoration: underline;
+  font-weight: bold;
+  box-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+  transition: background 0.3s ease;
+}
+
+/* Navbar active link */
+nav ul li a.active {
+  border-bottom: 2px solid #ffd580;
+}
+
+/* Section Title */
+.section-title {
+  text-align: center;
+  font-size: 2rem;
+  margin: 40px 0 20px;
+  color: #333;
+}
+
+/* Cards Section */
+.cards-section {
+  padding: 20px 60px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); /* 🔼 ขยายการ์ด */
+  gap: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 2px 4px 10px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+  text-align: center;
+  display: block;
+  cursor: pointer;
+
+  /* เพิ่มความสูง */
+  min-height: 360px; /* 🔺 เพิ่มความสูงของการ์ด */
+  padding-bottom: 20px; /* เพิ่ม padding ล่างถ้าต้องการ */
+}
+
+.card img {
+  width: 100%;
+  height: 200px; /* 🔼 เพิ่มความสูงรูป */
+  object-fit: cover;
+}
+
+.card h3 {
+  margin: 18px 0 10px;
+  font-size: 1.3rem; /* 🔼 ใหญ่ขึ้น */
+  color: #222;
+}
+
+.card p {
+  padding: 0 20px 25px;
+  font-size: 1rem; /* 🔼 ใหญ่ขึ้น */
+  color: #555;
+}
+
+.cards a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.btn:hover {
+  background-color: #f1c40f;
+}
